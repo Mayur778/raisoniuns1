@@ -1,0 +1,10 @@
+{
+  "name": "Raisoniuns",
+  "short_name": "Raisoniuns",
+  "description": "GH Raisoni FY B.Sc. AIML division portal",
+  "start_url": "/dashboard",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#06b6d4",
+  "icons": []
+}
